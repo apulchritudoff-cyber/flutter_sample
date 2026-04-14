@@ -1,8 +1,7 @@
-
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:example_app_2/login_screen.dart';
-import 'package:example_app_2/main_scaffold.dart'; // Import the new scaffold
+import 'package:example_app_2/main_scaffold.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
